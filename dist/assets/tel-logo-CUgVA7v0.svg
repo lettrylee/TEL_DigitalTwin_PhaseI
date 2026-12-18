@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 120" width="320" height="120">
+  <defs>
+    <style>
+      .tel-cyan { fill: #00A9E0; }
+      .tel-green { fill: #78BE20; }
+      .tel-tm { fill: #00A9E0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 14px; font-weight: 700; }
+    </style>
+  </defs>
+  <!-- Letter T -->
+  <path class="tel-cyan" d="M 12 18 L 84 18 L 84 38 L 58 38 L 58 102 L 38 102 L 38 38 L 12 38 Z" />
+  <!-- Letter E -->
+  <path class="tel-cyan" d="M 98 18 L 166 18 L 166 38 L 118 38 L 118 50 L 160 50 L 160 70 L 118 70 L 118 82 L 166 82 L 166 102 L 98 102 Z" />
+  <!-- E's inner square in Green (Corporate Identity) -->
+  <rect class="tel-green" x="118" y="70" width="22" height="22" />
+  <!-- Letter L -->
+  <path class="tel-cyan" d="M 180 18 L 200 18 L 200 82 L 252 82 L 252 102 L 180 102 Z" />
+  <!-- TM Mark -->
+  <text class="tel-tm" x="258" y="34">TM</text>
+</svg>
